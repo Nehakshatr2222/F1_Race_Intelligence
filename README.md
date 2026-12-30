@@ -434,7 +434,7 @@ I enjoy exploring datasets, solving analytical problems, and documenting my lear
 
 ### Connect With Me
 
-**GitHub:** https://github.com/Nehakshatr2222
+**Linkedin:** https://linkedin.com/in/neha-kshatriya-872183317
 
 ---
 
