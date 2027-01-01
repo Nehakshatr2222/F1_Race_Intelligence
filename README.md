@@ -28,6 +28,15 @@ The objective was to move beyond descriptive analysis and demonstrate how data s
 
 ---
 
+## Google Colab Notebook
+
+Explore the F1 Race Intelligence project through its Google Colab notebook.
+
+The notebook provides access to the project's analysis and Python implementation.
+
+**[Open F1 Race Intelligence in Google Colab](https://colab.research.google.com/drive/1E-m_JtZfpdShpBpMK13TStTKhmhk3PTh)**
+
+
 ## Project Objectives
 
 The primary objectives of this project were to:
